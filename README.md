@@ -166,10 +166,6 @@ When modifying the application:
 3. Test changes on a physical Android device.
 4. Verify production builds before submitting changes.
 
-## 📄 License
-
-Choose an appropriate open-source license before allowing public reuse. Until then, all rights are reserved by the project owner.
-
 ---
 
 **DailyMate – Organize your day, one note at a time.**
